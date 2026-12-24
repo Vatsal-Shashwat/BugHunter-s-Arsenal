@@ -12,11 +12,11 @@ Bug Hunter's Arsenal is for learners who want to get more systematic about web s
 
 You'll find (as the project grows):
 
-- Learning notes — clear explanations of networking, HTTP, DNS, web technologies, and common vulnerability classes.
-- Checklists — structured reminders for reconnaissance, web application reviews, API reviews, and reporting.
-- Workflows — practical ways to organize an authorized assessment from scope review to final notes.
-- Utilities — small command-line tools for repetitive checks and learning. Python will be the first focus; other languages may be added when they make sense.
-- Templates and references — reusable notes, report templates, and links to useful documentation.
+- __Learning notes__ — clear explanations of networking, HTTP, DNS, web technologies, and common vulnerability classes.
+- __Checklists__ — structured reminders for reconnaissance, web application reviews, API reviews, and reporting.
+- __Workflows__ — practical ways to organize an authorized assessment from scope review to final notes.
+- __Utilities__ — small command-line tools for repetitive checks and learning. Python will be the first focus; other languages may be added when they make sense.
+- __Templates and references__ — reusable notes, report templates, and links to useful documentation.
 
 The repository is a work in progress. Not every section or tool listed in the roadmap is available yet. Check the folders and project issues for what currently exists.
 

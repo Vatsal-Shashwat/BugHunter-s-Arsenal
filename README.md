@@ -1,6 +1,6 @@
 # Bug Hunter's Arsenal
 
-A practical collection of notes, checklists, workflows, and small utilities for learning web security and doing responsible security testing.
+> A bug bounty and web security learning toolkit — checklists, recon workflows, vulnerability notes, and Python utilities for authorized testing.
 
 This project is being built as a hands-on reference: part knowledge base, part field checklist, and part toolbox. The idea is to keep useful explanations and practical resources in one place instead of jumping between scattered notes.
 

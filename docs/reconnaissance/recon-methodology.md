@@ -618,3 +618,5 @@ Good reconnaissance directly feeds the next phase of testing:
 ## Final Note
 
 Reconnaissance is not about hoarding data—it is about building an accurate, in-scope, well-documented map of the target's attack surface so that subsequent testing is precise, lawful, and effective.
+
+> **Next:** [Post-Recon Actions](./post-recon-actions.md)

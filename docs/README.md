@@ -27,6 +27,8 @@ Technical notes and learning material related to web security.
 - [Server-Side Request Forgery (SSRF)](./vulnerabilities/ssrf.md)
 - [Server-Side Template Injection (SSTI)](./vulnerabilities/ssti.md)
 - [Command Injection](./vulnerabilities/command_injection.md)
+- [File Inclusion (LFI/RFI)](./vulnerabilities/lfi_rfi.md)
+- [File Upload](./vulnerabilities/File_Upload.md)
 
 ### 4. API Security (Upcoming)
 - Documentation will be added as topics are researched.
